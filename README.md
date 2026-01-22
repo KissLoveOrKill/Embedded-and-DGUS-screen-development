@@ -38,7 +38,7 @@ xll_demo/
 
 ## 🚀 示例工程列表
 
-位于 `Xll-IOT_Demo_Suites/Projects/` 目录下，包含以下功能演示：
+位于 `xll_demo/Xll-IOT_Demo_Suites/Projects/` 目录下，包含以下功能演示：
 
 | 工程目录 | 功能描述 |
 | :--- | :--- |
@@ -51,7 +51,7 @@ xll_demo/
 
 ## 📡 4G 模块与网络功能
 
-项目集成了对 4G 模块（如 SIM7600CE）的支持，主要功能代码位于 `GD32F4x_Firmware_Library/XLL_4G/`。
+项目集成了对 4G 模块（如 SIM7600CE）的支持，主要功能代码位于 `xll_demo/GD32F4x_Firmware_Library/XLL_4G/`。
 
 - **核心功能**:
   - AT 指令发送与解析 (`sim7600ce.c`)
@@ -65,12 +65,12 @@ xll_demo/
 ## 💻 使用说明
 
 1. **环境准备**: 建议使用 Keil MDK 或支持 GD32 的 IDE 进行开发。
-2. **导入工程**: 进入具体的 `Projects` 子目录打开工程文件。
+2. **导入工程**: 进入具体的 `xll_demo/Xll-IOT_Demo_Suites/Projects` 子目录打开工程文件。
 3. **编译烧录**: 编译项目并通过 J-Link / ST-Link 或 GD-Link 下载至开发板。
 4. **调试**: 使用串口调试助手连接板载串口，查看运行日志（波特率通常为 115200）。
 
 ## 📝 备注
 
-- `Utilities/gd32f4xx_XII-IOT.c/.h` 文件定义了开发板特定的 GPIO 映射，移植代码到其他硬件平台时需注意修改此处。
+- `xll_demo/Xll-IOT_Demo_Suites/Utilities/gd32f4xx_XII-IOT.c/.h` 文件定义了开发板特定的 GPIO 映射，移植代码到其他硬件平台时需注意修改此处。
 - 4G 模块初始化及状态检查代码通常位于 `main` 函数初始化阶段。
 
