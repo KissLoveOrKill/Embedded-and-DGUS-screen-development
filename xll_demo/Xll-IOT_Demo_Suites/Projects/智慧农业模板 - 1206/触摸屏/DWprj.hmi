@@ -1,0 +1,13 @@
+[INIT]
+PICFIX=1
+VARCount=64
+Version=-1
+SCREENDSIZE=800X480
+SPADDRESS=5000
+[IMG]
+0=0_首页.png
+1=1_湿度.png
+2=2_温度.png
+3=3_光照.png
+4=4_选择.png
+5=5.png
